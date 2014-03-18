@@ -17,11 +17,7 @@
 * affecter les droits sur le(s) projets (_développeur-admin projet_)
 * ajouter ou développer des modules (_développeur-admin projet_)
 * [Gérer les sources](https://github.com/ahn-ens-lyon/synopsx/wiki/Gérer les sources) (_développeur-admin projet_ / _encodeur_)
-
-* adapter les squelettes de la distrib par projet pour la publi° (_développeur-admin projet_)
-  * développer les requêtes (modifier ou ajouter ajouter des xqm) (_développeur-admin projet_)
-  * développer le front-end (modifier ajouter les XSLT, CSS, JS) (_développeur-admin projet_)
-
+* [Adapter les squelettes](https://github.com/ahn-ens-lyon/synopsx/wiki/Adapter les squelettes) (_développeur-admin projet_)  
 * valider les sources (encodeur)
 
 3- UseCase 3 - Phase de Publication
