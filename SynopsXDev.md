@@ -7,7 +7,7 @@
 
 1 - UseCase 1 phase de Spécification :
 * spécifier l'architecture globale (_concepteur_ / _développeur synopsX_)
-  * [Spécifier les règles de sécurité](https://github.com/ahn-ens-lyon/synopsx/wiki/Spécifier les règles de sécurité) : proxy, désactiver REST, pas de requêtes dans les url 
+  * [Spécifier les règles de sécurité](https://github.com/ahn-ens-lyon/synopsx/wiki/Spécifier les règles de sécurité) : choix à faire - proxy, REST 
   * spécifier les mises à jour la distrib (synopsX) 
   * créer le projet dans GitHub
   * définir le workflow de versionement
