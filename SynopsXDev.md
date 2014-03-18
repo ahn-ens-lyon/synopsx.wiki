@@ -12,7 +12,7 @@
   * spécifier la licence
 * spécifier les modules pour la publication (TEI, Biblio, etc.) 
 * spécifier l'interface d'administration 
-  * spécifier les paramétrages la distribution (création utilisateur, accès au backoffice)
+  * [spécifier les paramétrages la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Param%C3%A9trer%20la%20distribution) (création utilisateur, accès au backoffice)
 	
 2- UseCase 2 phase de développement des spec
 * Développement de l'archi (_développeur synopsX_)
