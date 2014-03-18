@@ -5,7 +5,7 @@
 1. encodeur projet(bdd)
 
 ### Cas d'utilisation
-1. UseCase 1 - Phase d'installation / paramétrage
+1- UseCase 1 - Phase d'installation / paramétrage
 * installer baseX (_administrateur serveur_ / _administrateur plateforme_) 
 * installer la distribution (synopsX) (_administrateur serveur_ / _administrateur plateforme_)
 * mettre à jour la distribution (synopsX) (_administrateur serveur_ /_administrateur plateforme_ / _développeur-admin projet_)
