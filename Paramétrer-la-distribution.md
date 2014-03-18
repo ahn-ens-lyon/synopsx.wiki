@@ -3,4 +3,4 @@
 * affecter les droits sur la plateforme (l'accès au backoffice (système utilisateur [OpenID ou BaseX]?))
 
 
-[SynopsXUse](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXUse) 
+[< Retour](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXUse) 
