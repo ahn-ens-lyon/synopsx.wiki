@@ -10,7 +10,8 @@ Quoi :
 
 La bdd sera composée d'une collection de fichiers
 
-Qui : encodeur/resp. scientifique du projet
+Qui : 
+- encodeur/resp. scientifique du projet
 
 Quoi :
 * charger ou modifier une source : ajout/modif/suppression d'un fichier dans la bdd
@@ -19,7 +20,12 @@ Quoi :
 
 ### Adapter les squelettes
 
-* [Adapter les squelettes / Ajouter des modules](https://github.com/ahn-ens-lyon/synopsx/wiki/Adapter les squelettes) (_développeur-admin projet_)  
+Qui : 
+- développeur du projet 
+
+* développer des fonctions : A un niveau moindre, il s'agira juste d'adapter les requêtes xqm à nos besoins, ou alors de concevoir et développer un à plusieurs modules (regroupant plusieurs fonctions). Le développement peut se faire dans le cadre du projet ou dans le cadre d'une collaboration avec d'autres projets de publication ayant le même besoin (Biblio).
+* développer le front-end (modifier ajouter les XSLT, CSS, JS) 
+  
 
 
 [< Retour](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXUse) 
