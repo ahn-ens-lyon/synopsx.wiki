@@ -1,2 +1,2 @@
-* [Cas d'utilisation - Utilisation de la plateforme](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXUse)
+* [Spécifications pour l'utilisation et installation de synopsX dans le cadre d'un projet de publication](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXUse)
 * [Cas d'utilisation - Développement infrastructure synopX](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXDev)
