@@ -1,4 +1,4 @@
-### Utilisateurs/trices
+### Utilisateurs
 1. administrateur plateforme
 1. développeur/administrateur projet(bdd)
 1. encodeur projet(bdd)
