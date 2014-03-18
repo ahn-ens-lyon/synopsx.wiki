@@ -3,14 +3,10 @@
 ### Phases
 
 1. [Installation et paramétrage](https://github.com/ahn-ens-lyon/synopsx/wiki/install-synopsx)
-2. [Gestion et édition de sources, adaptation de Synopx] pour le projet de publication (https://github.com/ahn-ens-lyon/synopsx/wiki/manage-sources-adapt-synopsx)
+2. [Gestion et édition de sources, adaptation de Synopx](https://github.com/ahn-ens-lyon/synopsx/wiki/manage-sources-adapt-synopsx) pour le projet de publication 
 3. [Publier les sources](https://github.com/ahn-ens-lyon/synopsx/wiki/publish-sources-with-synopsx)
 
-1- UseCase 1 - Phase d'installation / paramétrage
-* installer baseX (_administrateur serveur_ / _administrateur plateforme_) 
-* installer la distribution (synopsX) (_administrateur serveur_ / _administrateur plateforme_)
-* mettre à jour la distribution (synopsX) (_administrateur serveur_ /_administrateur plateforme_ / _développeur-admin projet_)
-* [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
+
 
 2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
 * créer un projet (_développeur-admin projet_) - 
