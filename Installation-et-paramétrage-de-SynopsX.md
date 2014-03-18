@@ -1,12 +1,12 @@
 Ces tâches sont toutes exécutées par un "administrateur serveur". Selon les situations (Huma-Num, DSI de l'ENS, DSI de l'ISH etc...), ce rôle incombe à une personne à l'extérieur du projet dont on dépendra, ou sera attribué à une personne au sein de l'équipe du projet.
 
-## Installer BaseX
+### Installer BaseX
 
 Télécharger une version de baseX compatible avec la version de SynopsX séléctionné et du serveur dont l'équipe dépendra pour son projet de publication.
 
-## Installer ou mettre à jour la distribution (une des versions) de SynopsX 
+### Installer ou mettre à jour la distribution (une des versions) de SynopsX 
 
 Télécharger une version de SynopsX, intégrant des modules de bases intéressants pour le projet de publication en question
 
-## [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) 
+### [Paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) 
 
