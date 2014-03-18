@@ -7,10 +7,8 @@
 
 1 - UseCase 1 phase de Spécification :
 * spécifier l'architecture globale (_concepteur_ / _développeur synopsX_)
-  * [Spécifier les règles de sécurité](https://github.com/ahn-ens-lyon/synopsx/wiki/Spécifier les règles de sécurité) : choix à faire - proxy, REST 
-  * spécifier les mises à jour la distrib (synopsX) 
-  * créer le projet dans GitHub
-  * définir le workflow de versionement
+  * [spécifier les règles de sécurité](https://github.com/ahn-ens-lyon/synopsx/wiki/Spécifier les règles de sécurité) : choix à faire - proxy, REST 
+  * [spécifier le workflow de la webapp](https://github.com/ahn-ens-lyon/synopsx/wiki/Spécifier le workflow de la webapp)
   * spécifier la licence
 * spécifier les modules pour la publication (TEI, Biblio, etc.) 
 * spécifier l'interface d'administration 
