@@ -12,7 +12,7 @@
 * [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
 
 2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
-* créer un projet (_développeur-admin projet_) - **répétable**
+* créer un projet (_développeur-admin projet_) - 
 * affecter les droits sur le(s) projets (_développeur-admin projet_)
 * [Gérer les sources](https://github.com/ahn-ens-lyon/synopsx/wiki/Gérer les sources) (_développeur-admin projet_ / _encodeur_)
 * [Adapter les squelettes / Ajouter des modules](https://github.com/ahn-ens-lyon/synopsx/wiki/Adapter les squelettes) (_développeur-admin projet_)  
