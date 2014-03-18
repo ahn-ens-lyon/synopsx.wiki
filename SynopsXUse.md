@@ -14,9 +14,8 @@
 2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
 * créer un projet (_développeur-admin projet_) - **répétable**
 * affecter les droits sur le(s) projets (_développeur-admin projet_)
-* ajouter ou développer des modules (_développeur-admin projet_)
 * [Gérer les sources](https://github.com/ahn-ens-lyon/synopsx/wiki/Gérer les sources) (_développeur-admin projet_ / _encodeur_)
-* [Adapter les squelettes](https://github.com/ahn-ens-lyon/synopsx/wiki/Adapter les squelettes) (_développeur-admin projet_)  
+* [Adapter les squelettes / Ajouter des modules](https://github.com/ahn-ens-lyon/synopsx/wiki/Adapter les squelettes) (_développeur-admin projet_)  
 * valider les sources (encodeur)
 
 3- UseCase 3 - Phase de Publication
