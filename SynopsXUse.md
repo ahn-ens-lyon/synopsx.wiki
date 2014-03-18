@@ -9,7 +9,7 @@
 * installer baseX (_administrateur plateforme_) 
 * installer la distribution (synopsX) (_administrateur plateforme_) 
 * mettre à jour la distribution (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
-* [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/paramétrer la distribution) (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
+* [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
 
 2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
 * créer un projet (_développeur-admin projet_) - **répétable**
