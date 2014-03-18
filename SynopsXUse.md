@@ -1,4 +1,5 @@
 ### Utilisateurs
+1. administrateur serveur
 1. administrateur plateforme
 1. développeur/administrateur projet(bdd)
 1. encodeur projet(bdd)
@@ -6,9 +7,9 @@
 ### Cas d'utilisation
 1. UseCase 1 - Phase d'installation / paramétrage
 
-* installer baseX (_administrateur plateforme_) 
-* installer la distribution (synopsX) (_administrateur plateforme_) 
-* mettre à jour la distribution (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
+* installer baseX (_administrateur serveur_ / _administrateur plateforme_) 
+* installer la distribution (synopsX) (_administrateur serveur_ / _administrateur plateforme_)
+* mettre à jour la distribution (synopsX) (_administrateur serveur_ /_administrateur plateforme_ / _développeur-admin projet_)
 * [paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) (synopsX) (_administrateur plateforme_ / _développeur-admin projet_)
 
 2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
