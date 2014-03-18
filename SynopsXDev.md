@@ -29,5 +29,5 @@
 4- UseCase 4 Phase de distribution / Déploiement 
 * Packager synopsX
 * Comiter une version sur gitHub
-* Documenter
+* Documenter la distribution
 
