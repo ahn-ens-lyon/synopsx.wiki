@@ -4,7 +4,7 @@
 1. encodeur projet(bdd)
 
 ### Cas d'utilisation
-1. UseCase - Phase d'installation / paramétrage
+1. UseCase 1 - Phase d'installation / paramétrage
 
 * installer baseX (_administrateur plateforme_) 
 * installer la distribution (synopsX) (_administrateur plateforme_) 
@@ -14,7 +14,7 @@
   * affecter les droits sur la plateforme (l'accès au backoffice (système utilisateur [OpenID ou BaseX]))
 
 
-2- UseCase - Phase de gestion et édition les sources (adaptation de synopX)
+2- UseCase 2 - Phase de gestion et édition les sources (adaptation de synopX)
 * créer un projet (_développeur-admin projet_) - **répétable**
 * affecter les droits sur le(s) projets (_développeur-admin projet_)
 * ajouter ou développer des modules (_développeur-admin projet_)
@@ -30,5 +30,5 @@
 
 * valider les sources (encodeur)
 
-3- UseCase - Phase de Publication
+3- UseCase 3 - Phase de Publication
 	
