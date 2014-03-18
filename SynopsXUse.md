@@ -1,3 +1,8 @@
+### Spécifications
+
+[Spécifications pour le développement et la gestion de projet de SynopsX]
+[Spécifications pour l'utilisation et installation de synopsX dans le cadre d'un projet de recherche]
+
 ### Utilisateurs
 1. administrateur serveur
 1. administrateur plateforme
