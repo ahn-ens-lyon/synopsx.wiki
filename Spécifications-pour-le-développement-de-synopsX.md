@@ -5,20 +5,8 @@
 
 ### Phase du développement de SynopX
 
-1 - [Phase de spécification](https://github.com/ahn-ens-lyon/synopsx/wiki/Phase de spécification)
-	
-2- Phase de développement des spec
-* Développer l'archi (_développeur synopsX_)
-  * développer les modules
-  * développer l'interface d'admin 
-	
-3- Phase de recettes/tests
-  * Tester l'archi (_testeur synopsX_)
-    * Tester les modules
-    * Tester l'interface d'admin
-	
-4- Phase de distribution / Déploiement 
-* Packager synopsX
-* Comiter une version sur gitHub
-* Documenter la distribution
+1. [Phase de spécification](https://github.com/ahn-ens-lyon/synopsx/wiki/Phase de spécification)	
+1. [Phase de développement des spec](https://github.com/ahn-ens-lyon/synopsx/wiki/Phase de développement des spec)
+1. [Phase de tests](https://github.com/ahn-ens-lyon/synopsx/wiki/Phase de tests) / Recettes
+1. [Phase de distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Phase de distribution) / Déploiement 
 
