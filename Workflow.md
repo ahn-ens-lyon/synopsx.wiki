@@ -54,9 +54,30 @@ On réalise les développements sur des branches de travail :
 git checkout nom_de_branche
 ```
 
-### Contribuer au projet
+### Contribuer au projet (contributeur externe)
 
 L'information sur la contribution au projet est renseignées dans un fichier [CONTRIBUTING.md](CONTRIBUTING.md) à la racine du répertoire.
+
+Nous aimons les "pull requests". Voici un guide rapide pour contribuer :
+
+Forkez le répertoire
+
+[voir si nous décidons quelque chose pour implémenter des tests de développement]
+
+Faîtes un "push" vers votre "fork" et soumettez un "pull request".
+
+À partir de ce moment, vous allez devoir nous attendre. Nous essayerons au moins de commenter vos "pull requests" s'ils ne sont pas acceptés dans les trois jours ouvrables. Il est possible que nous suggérions quelques changements, améliorations ou alternatives.
+
+Voici plusieurs éléments pour augmenter les chances que votre pull request soit accepté :
+
+[
+guidelines sur 
+- convention de nommage (fichiers, fonctions, variables) documentation
+- indentation
+- ligne blanche sans espaces
+a = b pas a=b
+Suivre en général les conventions que vous trouverez dans les fichiers !
+]
 
 cf. https://github.com/blog/1184-contributing-guidelines
 
