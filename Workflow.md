@@ -44,6 +44,8 @@ Pour conserver l'installation par défaut de BaseX, il peut être préférable d
 Travailler avec Git
 -----------
 
+### Branches de travail
+
 On considère habituellement que la branche 'master' est la branche stable.
 
 On réalise les développements sur des branches de travail :
@@ -52,7 +54,11 @@ On réalise les développements sur des branches de travail :
 git checkout nom_de_branche
 ```
 
+### Contribuer au projet
 
+Produire des guidelines pour contribuer au projet avec un fichier 'CONTRIBUTING.md'
+
+cf. https://github.com/blog/1184-contributing-guidelines
 
 
 
