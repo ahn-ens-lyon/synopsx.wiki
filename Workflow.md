@@ -56,7 +56,7 @@ git checkout nom_de_branche
 
 ### Contribuer au projet
 
-L'information sur la contribution au projet est renseignées dans un fichier [CONTRIBUTING.md] à la racine du répertoire.
+L'information sur la contribution au projet est renseignées dans un fichier [CONTRIBUTING.md](CONTRIBUTING.md) à la racine du répertoire.
 
 cf. https://github.com/blog/1184-contributing-guidelines
 
