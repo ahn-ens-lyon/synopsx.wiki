@@ -25,7 +25,36 @@ Toutefois, il ne semble pas que [le compte GitHub de BaseX](https://github.com/B
 
 S'il était possible d'installer BaseX directement avec Git, il pourrait être intéressant de pouvoir déployer SynopsX en utilisant les sous-modules de git.
 
-[Chapitre consacré aux sous-modules dans le GitBoo](http://git-scm.com/book/fr/Utilitaires-Git-Sous-modules).
+[Chapitre consacré aux sous-modules dans le Git BooK](http://git-scm.com/book/fr/Utilitaires-Git-Sous-modules).
+
+
+### Installer SynopsX avec Git
+
+Telle qu'elle est actuellement proposée, l'installation de SynopsX avec Git impose de vider le contenu du répertoire webapp tel qu'il est installé par BaseX.
+
+```bash
+cd <path_to_basex>/webapp
+rm -fr *
+git clone https://github.com/ahn-ens-lyon/synopsx.git .
+```
+
+Pour conserver l'installation par défaut de BaseX, il peut être préférable de cloner le répertoire pour en copier le contenu dans 'webapp', y compris les fichiers cachés, en créant un fichier '.gitignore' qui restreigne le versionning au contenu de SynopsX.
+
+
+Travailler avec Git
+-----------
+
+On considère habituellement que la branche 'master' est la branche stable.
+
+On réalise les développements sur des branches de travail :
+
+```git
+git checkout nom_de_branche
+```
+
+
+
+
 
 
 ---------------------
