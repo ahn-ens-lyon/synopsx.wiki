@@ -21,7 +21,7 @@ BaseX fait l'objet de mises à jour régulières. Pour pouvoir facilement mettre
 Toutefois, il ne semble pas que [le compte GitHub de BaseX](https://github.com/BaseXdb/) propose une version directement installable avec git sans avoir besoin de compiler les sources. En tous cas, le répertoire n'est pas à jour avec la dernière version.
 
 
-### Installer SynopsX comme sous-module de BaseX avec Git
+### Installer SynopsX comme sous-module avec Git
 
 S'il était possible d'installer BaseX directement avec Git, il pourrait être intéressant de pouvoir déployer SynopsX en utilisant les sous-modules de git.
 
