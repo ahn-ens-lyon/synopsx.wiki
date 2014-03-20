@@ -38,7 +38,7 @@ rm -fr *
 git clone https://github.com/ahn-ens-lyon/synopsx.git .
 ```
 
-Pour conserver l'installation par défaut de BaseX, il peut être préférable de cloner le répertoire pour en copier le contenu dans 'webapp', y compris les fichiers cachés, en créant un fichier '.gitignore' qui restreigne le versionning au contenu de SynopsX.
+Pour conserver l'installation par défaut de BaseX, il peut être préférable de cloner le répertoire pour en copier le contenu dans `webapp`, y compris les fichiers cachés, en créant un fichier `.gitignore` qui restreigne le versionning au contenu de SynopsX.
 
 
 Travailler avec Git
@@ -46,7 +46,7 @@ Travailler avec Git
 
 ### Branches de travail
 
-On considère habituellement que la branche 'master' est la branche stable.
+On considère habituellement que la branche `master` est la branche stable.
 
 On réalise les développements sur des branches de travail :
 
@@ -56,10 +56,9 @@ git checkout nom_de_branche
 
 ### Contribuer au projet
 
-Produire des guidelines pour contribuer au projet avec un fichier 'CONTRIBUTING.md'
+L'information sur la contribution au projet est renseignées dans un fichier [CONTRIBUTING.md] à la racine du répertoire.
 
 cf. https://github.com/blog/1184-contributing-guidelines
-
 
 
 
