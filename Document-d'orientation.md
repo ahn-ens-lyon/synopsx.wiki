@@ -1,0 +1,18 @@
+**Synopsis**
+
+_Subst. fém. Ouvrage, tableau présentant une vue synoptique de l'ensemble ou de l'une des parties d'une œuvre, d'une science, d'une question, ou qui en donne un aperçu. (Dict. xixeet xxes.)._
+
+
+
+----------
+
+Structured data web publishing is a brease !
+
+----------
+
+Une solution déclarative simple et légère, entièrement configurable pour publier des corpus XML hétérogènes.
+
+
+----------
+
+
