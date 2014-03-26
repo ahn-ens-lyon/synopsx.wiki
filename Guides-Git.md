@@ -1,10 +1,3 @@
----
-title: Guides Git
-file: nGit.md
-date: 5 mars 2014
-author: Emmanuel Chateau
----
-
 Guides Git
 ===========
 
