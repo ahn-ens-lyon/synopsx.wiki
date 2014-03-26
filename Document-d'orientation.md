@@ -6,7 +6,7 @@ _Subst. fém. Ouvrage, tableau présentant une vue synoptique de l'ensemble ou d
 
 ----------
 
-Structured data web publishing is a brease !
+Structured data web publishing is a breeze !
 
 ----------
 
