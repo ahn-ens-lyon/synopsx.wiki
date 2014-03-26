@@ -2,11 +2,16 @@ Ces tâches sont toutes exécutées par un "administrateur serveur". Selon les s
 
 ### 1. Installer BaseX
 
-Télécharger une version de baseX compatible avec la version de SynopsX séléctionnée et du serveur dont l'équipe dépendra pour son projet de publication.
+* Télécharger une version de baseX compatible avec la version de SynopsX séléctionnée et du serveur dont l'équipe dépendra pour son projet de publication.
+* Installation (
 
 ### 2. Installer ou mettre à jour la distribution (une des versions) de SynopsX 
 
-Télécharger une version de SynopsX, intégrant des modules de bases intéressants pour le projet de publication en question
+* Télécharger une version de SynopsX, intégrant des modules de bases intéressants pour le projet de publication en question
+* Plusieurs choix pour l'installation de synopsX : 
+  * avec un terminal
+  * Filezilla + interface web d'admin/backoffice
+* [Paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) 
 
-### 3. [Paramétrer la distribution](https://github.com/ahn-ens-lyon/synopsx/wiki/Paramétrer la distribution) 
+
 
