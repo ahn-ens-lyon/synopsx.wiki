@@ -8,11 +8,19 @@ _Subst. fém. Ouvrage, tableau présentant une vue synoptique de l'ensemble ou d
 
 Structured data web publishing is a breeze !
 
+
+Ce que l'on veut
 ----------
 
 Une solution déclarative simple et légère, entièrement configurable pour publier des corpus XML hétérogènes.
 
 
+Ce qui fait sens
 ----------
+
+- le respect des standards
+- RESTfulness
+- logique déclarative
+
 
 
