@@ -2,7 +2,7 @@ Sélection de guides de démarrage pour Git
 ---------
 
 ### [Git Un petit guide](http://rogerdudler.github.io/git-guide/index.fr.html)
-Très court tutoriel à la manière d'une cheatsheet, pour se mettre en bouche.
+Un court tutoriel à la manière d'une cheatsheet, pour se mettre en bouche.
 
 ### [Git Immersion](http://gitimmersion.com/)
 Très bon tutoriel interactif des opérations que l'on est le plus fréquemment conduit à réaliser avec Git.
@@ -10,7 +10,7 @@ Très bon tutoriel interactif des opérations que l'on est le plus fréquemment 
 ### [learning Git](http://training.github.com/)
 
 ### [pages d'aide du service github](help.github.com)
-
+Simple et concis, approprié pour travailler avec le service en ligne GitHub 
 
 Mieux comprendre le fonctionnement de Git
 ----------
@@ -19,6 +19,7 @@ Mieux comprendre le fonctionnement de Git
 Un court texte par l'un des contributeurs de GitHub présentant la philosophie de Git.
 
 ### [Une référence visuelle de Git](http://marklodato.github.io/visual-git-guide/index-fr.html)
+L'article permet de visualiser le fonctionnement des branches et du head
 
 ### [Git is simpler than you think](http://nfarina.com/post/9868516270/git-is-simpler)
 L'auteur décrit en détail la structure de l'archive Git, les différents objets constitutifs de la base de données et la manière dont git gère les différentes branches et les heads. En bref : le pourquoi du comment nécessaire pour comprendre.
