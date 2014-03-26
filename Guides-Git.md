@@ -1,6 +1,3 @@
-Guides Git
-===========
-
 Sélection de guides de démarrage pour Git
 ---------
 
