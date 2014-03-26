@@ -17,6 +17,20 @@ Une solution déclarative simple et légère, entièrement configurable pour pub
 Collaborer et mutualiser autour d'un outil pour la publication de corpus
 
 
+Ce qu'apporte synopsx
+-----------
+
+Proposer une solution clef-en-main que l'on peut aisément surcharger pour la personnaliser entièrement
+
+Fonctionnalités de base proposées :
+- [ ] Sortie des données (XML-TEI principalement) dans différents formats dont HTML
+- [ ] Réemployer des modules génériques (p.e. module bibliographique, production d'index, moteur de recherche plein-texte)
+- [ ] Gestion des sources (versionning, mise à jour des documents, outils d'édition)
+- [ ] Création d'un entrepôt OAI-PMH
+
+
+
+
 Ce qui fait sens
 ----------
 
