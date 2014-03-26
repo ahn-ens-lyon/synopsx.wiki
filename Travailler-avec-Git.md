@@ -8,6 +8,7 @@ Un court tutoriel à la manière d'une cheatsheet, pour se mettre en bouche.
 Très bon tutoriel interactif des opérations que l'on est le plus fréquemment conduit à réaliser avec Git.
 
 ### [learning Git](http://training.github.com/)
+Le service GitHub propose plusieurs ressources pour commencer. Notamment : [15 minutes pour apprendre Git](Got 15 minutes and want to learn Git?)
 
 ### [pages d'aide du service github](help.github.com)
 Simple et concis, approprié pour travailler avec le service en ligne GitHub 
