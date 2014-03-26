@@ -14,6 +14,8 @@ Ce que l'on veut
 
 Une solution déclarative simple et légère, entièrement configurable pour publier des corpus XML hétérogènes.
 
+Collaborer et mutualiser autour d'un outil pour la publication de corpus
+
 
 Ce qui fait sens
 ----------
