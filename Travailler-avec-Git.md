@@ -19,7 +19,7 @@ Mieux comprendre le fonctionnement de Git
 Un court texte par l'un des contributeurs de GitHub présentant la philosophie de Git.
 
 ### [Une référence visuelle de Git](http://marklodato.github.io/visual-git-guide/index-fr.html)
-L'article permet de visualiser le fonctionnement des branches et du head
+L'article permet de visualiser le fonctionnement des branches et du head.
 
 ### [Git is simpler than you think](http://nfarina.com/post/9868516270/git-is-simpler)
 L'auteur décrit en détail la structure de l'archive Git, les différents objets constitutifs de la base de données et la manière dont git gère les différentes branches et les heads. En bref : le pourquoi du comment nécessaire pour comprendre.
@@ -29,7 +29,7 @@ Ouvrages
 ---------
 
 ### [ProGit par Scott Chacon (FR)](http://git-scm.com/book/fr)
-L'ouvrage de Scott Chacon examine l'ensemble des fonctionnalités du système de version Git avec une progression tout à fait pédagogique. Je trouve la traduction française assez médiocre, il est parfois plus aisé d'avoir recours au [texte original en anglais](http://git-scm.com/book)
+L'ouvrage de Scott Chacon examine l'ensemble des fonctionnalités du système de version Git avec une progression tout à fait pédagogique. Je trouve la traduction française assez médiocre, il est parfois plus aisé d'avoir recours au [texte original en anglais](http://git-scm.com/book).
 
 ### [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/fr/)
 
