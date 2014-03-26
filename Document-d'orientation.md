@@ -35,7 +35,7 @@ Ce qui fait sens
 ----------
 
 - le respect des standards
-- H. M. RESTfulness
+- RESTfulness
 - logique déclarative
 - modularité
 
