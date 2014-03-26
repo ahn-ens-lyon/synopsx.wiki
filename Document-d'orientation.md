@@ -21,6 +21,7 @@ Ce qui fait sens
 - le respect des standards
 - RESTfulness
 - logique déclarative
+- modularité
 
 
 
