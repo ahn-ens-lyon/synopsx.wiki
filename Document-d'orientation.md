@@ -16,6 +16,7 @@ Une solution déclarative simple et légère, entièrement configurable pour pub
 
 Collaborer et mutualiser autour d'un outil pour la publication de corpus
 
+_insiste-t-on uniquement sur l'aspect publication ou également sur l'aspect gestion/édition de données ? Avec la connexion à oXygen et si on avance sur le versionnement des sources XML, on pourrait aussi mettre en avant cet aspect-là_
 
 Ce qu'apporte synopsx
 -----------
