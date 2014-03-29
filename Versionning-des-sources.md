@@ -4,5 +4,9 @@ L'approche habituelle consiste à stocker plusieurs versions d'un document dans 
 
 Plusieurs approches sont possibles :
 
-- reconstituer entièrement un système de version dans BaseX (lourd)
+- reconstituer entièrement un système de version dans BaseX (lourd + binaries)
+- implémenter dans BaseX la proposition de recommandation pour le versionning du web
 - versionner les fichiers avec un système de contrôle de version classique en utilisant une interface programmable
+
+Pour y réfléchir :
+- http://www.w3.org/2005/05/tr-versions
