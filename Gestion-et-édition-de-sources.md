@@ -1,3 +1,5 @@
+https://docs.google.com/presentation/d/1OeJpz9V5SoNnuEqJjAY4TsevaumhhDAtio56wm01Pw4/present#slide=id.p
+
 ### Configuration de SynopsX pour le projet
 
 Qui : 
