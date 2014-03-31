@@ -6,5 +6,3 @@ Choix à faire pour la protection des BDD dans SynopsX :
 
 
 
-
-[< Retour](https://github.com/ahn-ens-lyon/synopsx/wiki/SynopsXDev)
