@@ -11,11 +11,11 @@ Ces tâches sont toutes exécutées par un "administrateur serveur". Selon les s
 * Plusieurs choix pour l'installation de synopsX : 
   * avec un terminal
   * Filezilla + interface web d'admin/backoffice
-### 3 Paramétrer la distribution
-* nommer son environnement de travail (quand SynopsX sert à éditer plusieurs sites, on peut reprendre le nom d'une équipe ou d'un labo : Triangle, etc.)
-* créer des utilisateurs
-* supprimer des utilisateurs
-* affecter les droits sur la plateforme (l'accès au backoffice (système utilisateur [OpenID ou BaseX]?))
+* 3 Paramétrer la distribution
+  * nommer son environnement de travail (quand SynopsX sert à éditer plusieurs sites, on peut reprendre le nom d'une équipe ou d'un labo : Triangle, etc.)
+  * créer des utilisateurs
+  * supprimer des utilisateurs
+  * affecter les droits sur la plateforme (l'accès au backoffice (système utilisateur [OpenID ou BaseX]?))
 
 >> [Gestion et édition de sources](https://github.com/ahn-ens-lyon/synopsx/wiki/Gestion et édition de sources) 
 
