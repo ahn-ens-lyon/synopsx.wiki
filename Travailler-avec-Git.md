@@ -44,10 +44,19 @@ Travailler avec Github
 ---------
 Workflows, etc.
 
-#### [The illustrated guide to recover commits](http://www.programblings.com/2008/06/07/the-illustrated-guide-to-recovering-lost-commits-with-git/)
+### [The illustrated guide to recover commits](http://www.programblings.com/2008/06/07/the-illustrated-guide-to-recovering-lost-commits-with-git/)
+
 Parceque c'est parfois nécessaire...
 
-#### [Section "The Workflow" du Git user manual](https://www.kernel.org/pub/software/scm/git/docs/user-manual.html#the-workflow)
+
+### [Section "The Workflow" du Git user manual](https://www.kernel.org/pub/software/scm/git/docs/user-manual.html#the-workflow)
+
+
+### [Contributing to Open Source on GitHub](https://guides.github.com/overviews/os-contributing)
+
+
+### [Les workflows Git](https://www.atlassian.com/fr/git/workflows#!workflow-centralized)
+
 
 
 Quelques références sur Git et les DH
@@ -59,8 +68,3 @@ Rédiger avec Git
 ----------
 
 to come
-
-Workflow
-----------
-
-[Des tutoriaux sur les différents modèles de workflows](https://www.atlassian.com/fr/git/workflows)
