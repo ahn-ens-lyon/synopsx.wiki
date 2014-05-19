@@ -54,8 +54,10 @@ Parceque c'est parfois nécessaire...
 
 ### [Contributing to Open Source on GitHub](https://guides.github.com/overviews/os-contributing)
 
+Un guide de GitHub pour contribuer à des projets OpenSource, qui propose des méthodes de travail habituellement adoptées sur GitHub.
 
-### [Les workflows Git](https://www.atlassian.com/fr/git/workflows#!workflow-centralized)
+
+### [Les workflows Git](https://www.atlassian.com/fr/git/workflows)
 
 Tutoriaux en français sur les différents modèles de Workflows possibles en travaillant avec git.
 
