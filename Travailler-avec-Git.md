@@ -53,8 +53,14 @@ Parceque c'est parfois nécessaire...
 Quelques références sur Git et les DH
 ---------
 
+to come
 
 Rédiger avec Git
 ----------
 
 to come
+
+Workflow
+----------
+
+[Des tutoriaux sur les différents modèles de workflows](https://www.atlassian.com/fr/git/workflows)
