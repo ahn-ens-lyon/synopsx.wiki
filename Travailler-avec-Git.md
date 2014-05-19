@@ -57,6 +57,7 @@ Parceque c'est parfois nécessaire...
 
 ### [Les workflows Git](https://www.atlassian.com/fr/git/workflows#!workflow-centralized)
 
+Tutoriaux en français sur les différents modèles de Workflows possibles en travaillant avec git.
 
 
 Quelques références sur Git et les DH
