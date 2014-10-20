@@ -18,7 +18,7 @@ _Intégrer ici le schéma de Séverine._
 
 ### Via un terminal + méthode Curl : 
 * Ouvrir un terminal
-* Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (-i = include [le http header in the output] / -x = request (cad on déclare qu'on va travailler avec des http request methods (ici plus spécifiquement le protocole REST) / PUT est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la `commande -x / -T = upload file) : `
+* Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (**-i** = include [le http header in the output] / **-x** = request (c.a.d. qu'on déclare qu'on va travailler avec des _http request methods_ (ici plus spécifiquement le protocole REST qui définit des _http request methods_ qu'on utilise dans des uri) / **PUT** est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la `commande -x / -T = upload file) : `
 `$ curl -i -X PUT -T '/chemin-sur-machine-locale/file.xml' " admin:motdepasse@serveur.domaine.fr:8984/rest/nom-de-la-base" `
 
 ### Via un terminal + méthode ssh :
