@@ -31,7 +31,7 @@ Voici un copie d'écran de l'organisation des fichiers. :
 
 * On regarde où on est tombé : 
 `pwd `
-`/home/ssaidi`
+`/home/login`
 
 * On tape donc le chemin : 
 `cd /usr/local/basex/bin`
@@ -48,7 +48,7 @@ Voici la copie d'écran de ce qu'on doit obtenir :
 * Puis on crée sa BDD : 
 `CREATE DATABASE nomdelabase inputdelabase.xml `
 
-NB : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/ssaidi) via FTP avant de lancer cette commande.
+NB : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/cdupont) via FTP avant de lancer cette commande.
 
 NB 2 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
 
