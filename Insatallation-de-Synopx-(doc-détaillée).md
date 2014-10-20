@@ -122,9 +122,9 @@ Ouvrir Oxygen
 * Selectionner "WebDAV FTP WebDAV (S)FTP" dans la nouvelle boite de dialogue :
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install012.png)
 * Ensuite, dans la zone "Connexions", ajouter une nouvelle "connexion".
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install013.png)
 * Une boite de dialogue s'ouvre. Renseigner alors les champs pour permettre la connexion (en pensant à sélectionner WebDAV comme "source de données" :
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install014.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install013.png)
+
 * La connexion est alors établie avec le serveur : vous ne pouvez modifier en direct que les fichiers de "bases de données" : les fichiers XML. 
- 
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install014.png) 
 Les fichiers .xqm eux sont à modifier en local et à renvoyer via ftp (avec filezilla par exemple).
