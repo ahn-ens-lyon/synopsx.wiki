@@ -1,0 +1,116 @@
+# Installer SynopsX pour BaseX. Documentation externe
+
+## Serveurs BaseX
+Vous pouvez installer baseX en local, ou sur un serveur distant. Pour bénéficier d'une connexion sur un serveur distant, des serveurs de production peuvent être installés, à la demande, à l'infrastructure numérique d'HumaNum. 
+
+## Première connexion sur basex4labo et création d'une base de données XML
+Comme représenté sur le schéma ci-dessous, nous bénéficions de plusieurs méthodes pour aller sur cette machine : webdav (avec oXygen), curl, tunnel ssh, ftp, scp.
+
+Certaines méthode comme ssh, nous permettent de travailler directement sur le serveur distant : cette méthode peut donc être couplée avec l'utilisation du ftp en parallèle (pour envoyer les fichiers car ssh ne permet pas de voir ce qu'on a en local contrairement à curl). 
+
+D'autres méthodes comme curl (via un terminal. NB : pour les commandes REST, pas très pratique, très redondant, car on doit redonner l'url distante à chaque commande), ftp (copie de fichiers), scp (copie de fichiers) permettent de travailler à la fois sur la machine distante et la machine locale 
+
+Webdav permet la connexion directe au serveur web. 
+
+_Intégrer ici le schéma de Séverine._
+
+### Via un terminal + méthode Curl : 
+* Ouvrir un terminal
+* Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (-i = include [le http header in the output] / -x = request (cad on déclare qu'on va travailler avec des http request methods (ici plus spécifiquement le protocole REST) / PUT est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la `commande -x / -T = upload file) : `
+`$ curl -i -X PUT -T '/chemin-sur-machine-locale/file.xml' " admin:motdepasse@serveur.domaine.fr:8984/rest/nom-de-la-base" `
+
+### Via un terminal + méthode ssh :
+* On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
+`ssh loginENS:mdp@serveur.domaine.fr`
+* En vous connectant ainsi à BaseX, vous arrivez par défaut dans le dossier home/login (ex : home/dupond) il faut remonter de 2 répertoires (pour ensuite trouver ce chemin : /usr/local/basex/bin). 
+
+Voici un copie d'écran de l'organisation des fichiers. :
+_ install001.png_
+
+* On regarde où on est tombé : 
+`pwd `
+`/home/ssaidi`
+
+* On tape donc le chemin : 
+`cd /usr/local/basex/bin`
+
+* Puis on liste le contenu pour vérifier que basexclient est bien dans les parages : 
+`ls `
+
+Voici la copie d'écran de ce qu'on doit obtenir :
+ _install002.png_
+
+* Puis on ouvre basexclient : 
+`./basexclient`
+ 
+* Puis on crée sa BDD : 
+`CREATE DATABASE nomdelabase inputdelabase.xml `
+
+NB : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/ssaidi) via FTP avant de lancer cette commande.
+
+NB 2 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
+
+## Installer SynopsX
+
+SynopsX est sur Github : https://github.com/ahn-ens-lyon/synopsx. Vous pourrez donc récupérer l'entrepôt des dossiers/fichiers de SynopsX (NB : si ce n'est pas déjà le cas le module synopsX est à placer dans usr/local/ à côté de basex) :
+
+1. Soit avec Git sur l'application distante
+Ca, c'est déjà installé sur les serveurs pour basex du CBP. On peut donc vérifier et effectuer les mises à jour directement via commandes ssh dans un terminal (sudo [pour dire qu'on est admin root] et git pull / git status). 
+`user@serveur:/usr/local/basex$ cd /usr/local/synopsx`
+`user@serveur:/usr/local/synopsx$ git status`
+`# On branch master`
+`nothing to commit (working directory clean)`
+`user@serveur:/usr/local/synopsx$ sudo git pull`
+`Already up-to-date.`
+`user@serveur:/usr/local/synopsx$`
+
+2. soit en utilisant Egit (Github for Eclipse - documentation?); 
+
+3. soit en utilisant l'application Github :
+* Github pour les PC: 
+Télécharger : https://windows.github.com/
+Doc pour l'install' : https://windows.github.com/help.html
+* Github pour les Mac
+Télécharger : https://mac.github.com/
+Doc pour l'install' : https://mac.github.com/help.html
+
+Si on choisit cette 3ème option : on peut récupérer l'entrepôt en cliquant (directement dans l'espace github de synopsX) sur "Clone in Desktop".
+ 
+* Une boite de dialogue s'ouvre la première fois :
+ 
+* Sélectionner Gihub et cliquer sur OK. 
+* Votre mot de passe pour une connexion ssh va vous être demandé plusieurs fois.
+* On va vous demander de choisir en local l'emplacement où ranger l'entrepôt de dossiers/fichiers de SynopsX, par exemple :
+* On peut vérfier le nombre de dépôts auxquels on a accès via "Repositories" :
+* Il ne vous reste plus qu'à aller chercher cet ensemble de dossiers et de fichier et de les envoyer sur le serveur via FTP, dans usr/local/synopsx:
+Créer un alias entre usr/local/basex/webapp et usr/local/basex/synopsx/webapp : 
+
+`ln -s /usr/local/synopsx/webapp /usr/local/basex/webapp`
+
+Question : où met-on les fichiers restxq? dans /usr/local/basex/webapp? ou dans /usr/local/synopsx/webapp? question des bonnes pratiques sur les modif de fichiers sources de synopsx
+
+## Visualiser sur le navigateur
+Dans votre navigateur internet, aller faire un tour sur votre installation :
+
+http://nomserveur.domaine.fr:8984/
+
+* Voici ce que vous devriez obtenir : 
+ _img_
+
+## Adapter SynopsX pour travailler avec sa bases de données
+Pour modifier ses fichiers de base de données (les fichiers XML) tout en restant connecté à sa base de données, le plus simple est d'utiliser Oxygen. Ainsi, inutile de recréer la base de données à chaque modification de fichier.
+
+## Connexion à la BDD XML via Oxygen
+
+Ouvrir Oxygen
+* Aller dans Fenêtre > Afficher la vue > Explorateur de Sources de Données
+ 
+* La fenêtre de dialogue s'ouvre alors à gauche de l'application :+1: 
+* Clic droit sur "Connexion" +  choisir "Configurer les sources de données" :
+* Selectionner "WebDAV FTP WebDAV (S)FTP" dans la nouvelle boite de dialogue :
+* Ajouter les fichers pilotes téléchargés un à un + cliquer sur "Accepter" :
+* Ensuite, dans la zone "Connexions", ajouter une nouvelle "connexion" (+).
+* Une boite de dialogue s'ouvre. Renseigner alors les champs pour permettre la connexion (en pensant à sélectionner WebDAV comme "source de données" :
+* La connexion est alors établie avec le serveur : vous ne pouvez modifier en direct que les fichiers de "bases de données" : les fichiers XML. 
+ 
+Les fichiers .xqm eux sont à modifier en local et à renvoyer via ftp (avec filezilla par exemple).
