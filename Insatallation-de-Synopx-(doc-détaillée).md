@@ -4,7 +4,7 @@
 Vous pouvez installer baseX en local, ou sur un serveur distant. Pour bénéficier d'une connexion sur un serveur distant, des serveurs de production peuvent être installés, à la demande, à l'infrastructure numérique d'HumaNum. 
 
 ## Première connexion sur basex4labo et création d'une base de données XML
-Comme représenté sur le schéma ci-dessous, nous bénéficions de plusieurs méthodes pour aller sur cette machine : webdav (avec oXygen), curl, tunnel ssh, ftp, scp.
+Comme représenté sur le schéma ci-dessous, nous pouvons utiliser plusieurs méthodes pour aller sur cette machine : webdav (avec oXygen), curl, tunnel ssh, ftp, scp.
 
 Certaines méthodes, **comme ssh**, nous permettent de travailler directement sur le serveur distant : cette méthode peut donc être couplée avec l'utilisation du ftp en parallèle (pour envoyer les fichiers car ssh ne permet pas de voir ce qu'on a en local contrairement à curl). 
 
