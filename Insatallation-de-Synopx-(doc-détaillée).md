@@ -70,7 +70,7 @@ Ca, c'est déjà installé sur les serveurs pour basex du CBP. On peut donc vér
 
 3. soit en utilisant l'application Github :
 
-**Github pour les PC : **
+**Github pour les PC :**
 
 Télécharger : https://windows.github.com/
 
