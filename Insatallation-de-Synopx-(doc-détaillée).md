@@ -121,7 +121,7 @@ Ouvrir Oxygen
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install010.png)
 * Selectionner "WebDAV FTP WebDAV (S)FTP" dans la nouvelle boite de dialogue :
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install012.png)
-* Ensuite, dans la zone "Connexions", ajouter une nouvelle "connexion".
+* Ensuite, dans la zone "Connexions", ajouter une nouvelle "connexion" (cliquer sur +).
 * Une boite de dialogue s'ouvre. Renseigner alors les champs pour permettre la connexion (en pensant à sélectionner WebDAV comme "source de données" :
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install013.png)
 
