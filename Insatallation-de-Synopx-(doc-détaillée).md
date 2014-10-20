@@ -44,7 +44,7 @@ Voici la copie d'écran de ce qu'on doit obtenir :
 
 * Puis on ouvre basexclient : 
 `./basexclient`
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install003.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install003_2.png)
 * Puis on crée sa BDD : 
 `CREATE DATABASE nomdelabase inputdelabase.xml `
 
@@ -77,15 +77,15 @@ Télécharger : https://mac.github.com/
 Doc pour l'install' : https://mac.github.com/help.html
 
 Si on choisit cette 3ème option : on peut récupérer l'entrepôt en cliquant (directement dans l'espace github de synopsX) sur "Clone in Desktop".
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install004.png) 
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install003.png) 
 * Une boite de dialogue s'ouvre la première fois :
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install005.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install004.png)
 * Sélectionner Gihub et cliquer sur OK. 
 * Votre mot de passe pour une connexion ssh va vous être demandé plusieurs fois.
 * On va vous demander de choisir en local l'emplacement où ranger l'entrepôt de dossiers/fichiers de SynopsX, par exemple :
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install006.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install005.png)
 * On peut vérfier le nombre de dépôts auxquels on a accès via "Repositories" :
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install007.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install006.png)
 * Il ne vous reste plus qu'à aller chercher cet ensemble de dossiers et de fichier et de les envoyer sur le serveur via FTP, dans usr/local/synopsx:
 Créer un alias entre usr/local/basex/webapp et usr/local/basex/synopsx/webapp : 
 
@@ -99,7 +99,7 @@ Dans votre navigateur internet, aller faire un tour sur votre installation :
 http://nomserveur.domaine.fr:8984/
 
 * Voici ce que vous devriez obtenir : 
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install008.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install007.png)
 
 ## Adapter SynopsX pour travailler avec sa base de données
 Pour modifier ses fichiers de base de données (les fichiers XML) tout en restant connecté à sa base de données, le plus simple est d'utiliser Oxygen. Ainsi, inutile de recréer la base de données à chaque modification de fichier.
@@ -108,11 +108,11 @@ Pour modifier ses fichiers de base de données (les fichiers XML) tout en restan
 
 Ouvrir Oxygen
 * Aller dans Fenêtre > Afficher la vue > Explorateur de Sources de Données
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install009.png) 
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install008.png) 
 * La fenêtre de dialogue s'ouvre alors à gauche de l'application : 
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install010.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install09.png)
 * Clic droit sur "Connexion" +  choisir "Configurer les sources de données" :
-![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install011.png)
+![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install010.png)
 * Selectionner "WebDAV FTP WebDAV (S)FTP" dans la nouvelle boite de dialogue :
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install012.png)
 * Ensuite, dans la zone "Connexions", ajouter une nouvelle "connexion".
