@@ -69,10 +69,10 @@ Ca, c'est déjà installé sur les serveurs pour basex du CBP. On peut donc vér
 2. soit en utilisant Egit (Github for Eclipse - documentation?); 
 
 3. soit en utilisant l'application Github :
-* Github pour les PC: 
+**Github pour les PC : **
 Télécharger : https://windows.github.com/
 Doc pour l'install' : https://windows.github.com/help.html
-* Github pour les Mac
+**Github pour les Mac :**
 Télécharger : https://mac.github.com/
 Doc pour l'install' : https://mac.github.com/help.html
 
