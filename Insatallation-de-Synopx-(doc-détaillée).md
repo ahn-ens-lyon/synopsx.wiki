@@ -92,8 +92,9 @@ Si on choisit cette 3ème option : on peut récupérer l'entrepôt en cliquant (
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install005.png)
 * On peut vérfier le nombre de dépôts auxquels on a accès via "Repositories" :
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install006.png)
-* Il ne vous reste plus qu'à aller chercher cet ensemble de dossiers et de fichier et de les envoyer sur le serveur via FTP, dans usr/local/synopsx:
-Créer un alias entre usr/local/basex/webapp et usr/local/basex/synopsx/webapp : 
+* Il ne vous reste plus qu'à aller chercher cet ensemble de dossiers et de fichier et de les envoyer sur le serveur via FTP, dans usr/local/synopsx.
+
+### Créer un alias entre usr/local/basex/webapp et usr/local/basex/synopsx/webapp
 
 `ln -s /usr/local/synopsx/webapp /usr/local/basex/webapp`
 
