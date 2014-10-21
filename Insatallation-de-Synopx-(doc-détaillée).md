@@ -23,7 +23,9 @@ _Intégrer ici le schéma de Séverine._
 
 ### Via un terminal + méthode ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
-`ssh loginENS:mdp@serveur.domaine.fr`
+`ssh login:mdp@serveur.domaine.fr`
+* ou :
+`ssh login@serveur.domaine.fr`
 * En vous connectant ainsi à BaseX, vous arrivez par défaut dans le dossier home/login (ex : home/dupond) il faut remonter de 2 répertoires (pour ensuite trouver ce chemin : /usr/local/basex/bin). 
 
 Voici un copie d'écran de l'organisation des fichiers. :
