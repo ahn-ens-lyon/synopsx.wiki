@@ -19,10 +19,10 @@ _Intégrer ici le schéma de Séverine._
 * Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (**-i** = include [le http header in the output] / **-x** = request (c.a.d. qu'on déclare qu'on va travailler avec des _http request methods_ (ici plus spécifiquement le protocole REST qui définit des _http request methods_ qu'on utilise dans des uri) / **PUT** est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la commande -x / -T = upload file) : 
 
 Créer une nouvelle base et un contenu en curl:
-`$ curl -i -X PUT -T "/chemin-sur-machine-locale/file.xml" " admin:motdepasse@serveur.domaine.fr:8984/rest/nom-de-la-base"`
+`curl -i -X PUT -T "/chemin-sur-machine-locale/file.xml" " admin:motdepasse@serveur.domaine.fr:8984/rest/nom-de-la-base"`
 
 Créer un contenu dans une base pré-existante:
-`$ curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>ADD /home/login/myProject.xml</text></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
+`curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>ADD /home/login/myProject.xml</text></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
 
 ### Via un terminal + méthode ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
