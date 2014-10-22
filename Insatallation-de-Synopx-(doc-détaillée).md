@@ -4,13 +4,13 @@
 Vous pouvez installer baseX en local ou sur un serveur distant. Pour bénéficier d'une connexion sur un serveur distant, des serveurs de production peuvent être installés, à la demande, à la très grande infrastructure [HumaNum](http://www.huma-num.fr/). 
 
 ## Première connexion sur le serveur où est installé baseX (basex4labo au CBP) et création d'une base de données
-Comme représenté sur le schéma ci-dessous, nous pouvons utiliser plusieurs commandes bash pour aller sur cette machine : webdav (avec oXygen), curl, tunnel ssh, ftp, scp.
+Comme représenté sur le schéma ci-dessous, nous pouvons utiliser plusieurs méthodes pour aller sur cette machine : webdav (avec oXygen), curl, tunnel ssh, ftp, scp.
 
-Les commandes bash **comme ssh ou curl**, nous permettent de travailler directement sur le serveur distant : ces commandes peuvent donc être couplées avec l'utilisation d'un logiciel type fileZilla avec le protocole sftp/ssh en parallèle (pour envoyer les fichiers sur son espace perso, avant de lancer les commandes).
+**Les commandes bash comme ssh ou curl**, nous permettent de travailler directement sur le serveur distant : ces commandes peuvent donc être couplées avec l'utilisation d'un logiciel type fileZilla avec le protocole sftp/ssh en parallèle (pour envoyer les fichiers sur son espace perso, avant de lancer les commandes).
 
 NB : pour les commandes REST, curl pas très pratique, très redondant, car on doit redonner l'url distante à chaque commande
 
-L'utilisation d'oXygen, permettra de se connecter _en webdav_ directement au serveur web (cf documentation plus bas).
+**L'utilisation d'oXygen**, permettra de se connecter _en webdav_ directement au serveur web (cf documentation plus bas).
 
 _Intégrer ici le schéma de Séverine._
 
