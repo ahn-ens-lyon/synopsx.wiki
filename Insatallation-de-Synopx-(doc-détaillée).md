@@ -24,9 +24,9 @@ $ `curl -i -X PUT -T "/chemin-sur-machine-locale/file.xml" " admin:motdepasse@se
 Créer un contenu dans une base pré-existante:
 $ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>ADD /home/login/myProject.xml</text></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
 
-NB : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `[http://serveur.domaine.fr:8984/rest](http://serveur.domaine.fr:8984/rest)`
+NB : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`
 
-NB : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `[http://serveur.domaine.fr:8984/rest/nom_de_la_BDD](http://serveur.domaine.fr:8984/rest/nom_de_la_BDD)`
+NB : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
 
 
 ### Via un terminal + méthode ssh :
