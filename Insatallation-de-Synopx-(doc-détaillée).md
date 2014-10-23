@@ -39,7 +39,8 @@ NB : pour vérifier les ressources présentes dans une base du serveur utiliser 
 `ssh login@serveur.domaine.fr`
 * En vous connectant ainsi à BaseX, vous arrivez par défaut dans le dossier home/login (ex : home/dupond) il faut remonter de 2 répertoires (pour ensuite trouver ce chemin : /usr/local/basex/bin). 
 
-Voici un copie d'écran de l'organisation des fichiers. :
+Voici un copie d'écran de l'organisation des fichiers :
+
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install001.png)
 
 * On regarde où on est tombé : 
