@@ -96,15 +96,17 @@ SynopsX est sur Github : https://github.com/ahn-ens-lyon/synopsx. Vous pourrez d
 
 _Systèmes d'exploitation_
 
-**Github pour les PC :**
+* Github pour les PC:
 
-* Télécharger : https://windows.github.com/
-* Doc pour l'install' : https://windows.github.com/help.html
+- Télécharger : https://windows.github.com/
 
-**Github pour les Mac :**
+- Doc pour l'install' : https://windows.github.com/help.html
 
-* Télécharger : https://mac.github.com/
-* Doc pour l'install' : https://mac.github.com/help.html
+* Github pour les Mac:
+
+- Télécharger : https://mac.github.com/
+
+- Doc pour l'install' : https://mac.github.com/help.html
 
 Si on choisit cette 3ème option : on peut récupérer l'entrepôt en cliquant (directement dans l'espace github de synopsX) sur "Clone in Desktop".
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install003.png) 
