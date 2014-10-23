@@ -14,7 +14,7 @@ NB : pour les commandes REST, curl pas très pratique, très redondant, car on d
 
 _Intégrer ici le schéma de Séverine._
 
-### Les commandes bash curl : 
+### Les commandes curl : 
 * Ouvrir un terminal
 * Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (**-i** = include [le http header in the output] / **-x** = request (c.a.d. qu'on déclare qu'on va travailler avec des _http request methods_ (ici plus spécifiquement le protocole REST qui définit des _http request methods_ qu'on utilise dans des uri) / **PUT** est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la commande -x / -T = upload file) : 
 
@@ -29,7 +29,7 @@ NB : pour vérifier les bases présentes sur son serveur utiliser l'url suivante
 NB : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
 
 
-### Via un terminal + méthode ssh :
+### Les commandes ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
 `ssh login:mdp@serveur.domaine.fr`
 * ou :
