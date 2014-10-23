@@ -16,6 +16,7 @@ _Intégrer ici le schéma de Séverine._
 
 ### Les commandes curl : 
 * Avoir en tête l'organisation des fichiers :
+
 ![](http://mosare.ens-lyon.fr/IMG/png/img-install-basex/install001.png)
 * Ouvrir un terminal
 * Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (**-i** = include [le http header in the output] / **-x** = request (c.a.d. qu'on déclare qu'on va travailler avec des _http request methods_ (ici plus spécifiquement le protocole REST qui définit des _http request methods_ qu'on utilise dans des uri) / **PUT** est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la commande -x / -T = upload file) : 
