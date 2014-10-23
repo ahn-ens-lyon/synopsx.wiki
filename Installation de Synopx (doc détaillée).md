@@ -94,8 +94,6 @@ SynopsX est sur Github : https://github.com/ahn-ens-lyon/synopsx. Vous pourrez d
 
 **soit en utilisant l'application Github**
 
-_Systèmes d'exploitation_
-
 Github pour les PC:
 
 - Télécharger : https://windows.github.com/
