@@ -81,22 +81,23 @@ NB 4 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et 
 
 SynopsX est sur Github : https://github.com/ahn-ens-lyon/synopsx. Vous pourrez donc récupérer l'entrepôt des dossiers/fichiers de SynopsX (NB : si ce n'est pas déjà le cas le module synopsX est à placer dans usr/local/ à côté de basex) :
 
-1. Soit avec Git sur l'application distante (ça, c'est déjà installé sur les serveurs pour basex du CBP) On peut donc vérifier et effectuer les mises à jour directement via commandes ssh dans un terminal (sudo [pour dire qu'on est admin root] et git pull / git status). Par exemple, quand on est dans /usr/local/synopsx :
+### Soit avec Git sur l'application distante : 
+
+(ça, c'est déjà installé sur les serveurs pour basex du CBP) On peut donc vérifier et effectuer les mises à jour directement via commandes ssh dans un terminal (sudo [pour dire qu'on est admin root] et git pull / git status). Par exemple, quand on est dans /usr/local/synopsx :
 
 `$ sudo git status`
 
 `$ sudo git pull`
 
 
-2. soit en utilisant Egit (Github for Eclipse - documentation?); 
+### soit en utilisant Egit (Github for Eclipse - documentation?); 
 
-3. soit en utilisant l'application Github :
+### soit en utilisant l'application Github :
 
 **Github pour les PC :**
 
-Télécharger : https://windows.github.com/
-
-Doc pour l'install' : https://windows.github.com/help.html
+* Télécharger : https://windows.github.com/
+* Doc pour l'install' : https://windows.github.com/help.html
 
 **Github pour les Mac :**
 
