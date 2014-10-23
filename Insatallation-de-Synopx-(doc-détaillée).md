@@ -27,9 +27,14 @@ $ `curl -i -X PUT -T "/home/login/file.xml" " admin:motdepasse@serveur.domaine.f
 Créer un contenu dans une base pré-existante:
 $ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>ADD /home/login/myProject.xml</text></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
 
-NB : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`
+NB 1 : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`
 
-NB : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
+NB 2 : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
+
+NB 3 : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/cdupont) via FTP avant de lancer cette commande.
+
+NB 4 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
+
 
 
 ### Les commandes ssh :
@@ -62,9 +67,13 @@ Voici la copie d'écran de ce qu'on doit obtenir :
 * Puis on crée sa BDD : 
 `CREATE DATABASE nomdelabase inputdelabase.xml `
 
-NB : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/cdupont) via FTP avant de lancer cette commande.
+NB 1 : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`
 
-NB 2 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
+NB 2 : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
+
+NB 3 : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/cdupont) via FTP avant de lancer cette commande.
+
+NB 4 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
 
 ## Installer SynopsX
 
