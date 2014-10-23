@@ -96,13 +96,13 @@ SynopsX est sur Github : https://github.com/ahn-ens-lyon/synopsx. Vous pourrez d
 
 _Systèmes d'exploitation_
 
-* Github pour les PC:
+Github pour les PC:
 
 - Télécharger : https://windows.github.com/
 
 - Doc pour l'install' : https://windows.github.com/help.html
 
-* Github pour les Mac:
+Github pour les Mac:
 
 - Télécharger : https://mac.github.com/
 
