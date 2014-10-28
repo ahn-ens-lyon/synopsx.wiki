@@ -34,6 +34,12 @@ $ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'
 
 NB 1 : il faut donc penser à placer nos fichiers dans home/login (ex : home/cdupont) via SFTP avant de lancer cette commande.
 
+NB 2 : les espaces étant signifiant dans les corpus XML, il faut spécifier au serveur basex l'option CHOP=FALSE lors de la création d'une base. 
+
+$ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>CREATE DB dbname</text>**<option name='chop' value='false'/>**</command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
+
+
+
 ### Les commandes ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
 `ssh login:mdp@serveur.domaine.fr`
