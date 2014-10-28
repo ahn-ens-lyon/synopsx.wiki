@@ -36,8 +36,9 @@ NB 1 : il faut donc penser à placer nos fichiers dans home/login (ex : home/cdu
 
 NB 2 : les espaces étant signifiant dans les corpus XML, il faut spécifier au serveur basex l'option CHOP=FALSE lors de la création d'une base. 
 
-$ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>CREATE DB dbname</text>**<option name='chop' value='false'/>**</command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
+$ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>CREATE DB dbname</text><option name='chop' value='false'/></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
 
+NB 3 : On peut de la même manière fixé les options (index full text, index attribute ...), voir la liste complète des options ici : http://docs.basex.org/wiki/Options
 
 
 ### Les commandes ssh :
