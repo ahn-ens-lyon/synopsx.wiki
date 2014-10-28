@@ -40,6 +40,8 @@ $ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'
 
 NB 3 : On peut de la même manière fixé les options (index full text, index attribute ...), voir la liste complète des options ici : http://docs.basex.org/wiki/Options
 
+NB 4 : Pour vérifier les options sur un serveur, on peut utiliser la commande suivante : 
+http://serveur.domaine.fr:8984?command=INFO DB
 
 ### Les commandes ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
