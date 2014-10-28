@@ -1,7 +1,9 @@
 # Installer SynopsX pour BaseX. Documentation externe
 
 ## Serveurs BaseX
-Vous pouvez installer baseX en local ou sur un serveur distant. Pour bénéficier d'une connexion sur un serveur distant, des serveurs de production peuvent être installés, à la demande, à la très grande infrastructure [HumaNum](http://www.huma-num.fr/). 
+Vous pouvez installer baseX en local ou sur un serveur distant (NB : pensez à lancer le serveur http, voir ici pour la commande exact : http://docs.basex.org/wiki/Startup#BaseX_HTTP_Server)
+
+Pour bénéficier d'une connexion sur un serveur distant, des serveurs de production peuvent être installés, à la demande, à la très grande infrastructure [HumaNum](http://www.huma-num.fr/). 
 
 ## Première connexion sur le serveur où est installé baseX (basex4labo au CBP) et création d'une base de données
 Comme représenté sur le schéma ci-dessous, nous pouvons utiliser plusieurs outils pour aller sur cette machine :  oXygen (webdav), commandes bash (curl, ssh), fileZilla (protocole sftp/ssh). 
