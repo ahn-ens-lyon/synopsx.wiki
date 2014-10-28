@@ -33,7 +33,7 @@ NB 1 : pour vérifier les bases présentes sur son serveur utiliser l'url suivan
 
 NB 2 : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
 
-NB 3 : il faut donc penser à placer le fichier de base de données XML (monfichier.xml) dans home/login (ex : home/cdupont) via FTP avant de lancer cette commande.
+NB 3 : il faut donc penser à placer nos fichiers dans home/login (ex : home/cdupont) via SFTP avant de lancer cette commande.
 
 NB 4 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
 
