@@ -24,20 +24,13 @@ _Intégrer ici le schéma de Séverine._
 * Dans le terminal local on va se connecter directement au serveur distant + créer la base de données avec un fichier XML qu'on a en local (**-i** = include [le http header in the output] / **-x** = request (c.a.d. qu'on déclare qu'on va travailler avec des _http request methods_ (ici plus spécifiquement le protocole REST qui définit des _http request methods_ qu'on utilise dans des uri) / **PUT** est une commande REST, qui ici nous permet d'envoyer le fichier xml sur la base distante par une URI; il est compris par curl grâce à la commande -x / -T = upload file) : 
 
 Créer une nouvelle base et un contenu en curl:
+(remarques : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`. Pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`)
 $ `curl -i -X PUT -T "/home/login/file.xml" " admin:motdepasse@serveur.domaine.fr:8984/rest/nom-de-la-base"`
 
 Créer un contenu dans une base pré-existante:
 $ `curl -i -X POST -H "Content-Type:" -d "<command xmlns='http://basex.org/rest'><text>ADD /home/login/myProject.xml</text></command>" "login:mdp@serveur.domaine.fr:8984/rest/myProject" `
 
-NB 1 : pour vérifier les bases présentes sur son serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest`
-
-NB 2 : pour vérifier les ressources présentes dans une base du serveur utiliser l'url suivante dans un navigateur : `http://serveur.domaine.fr:8984/rest/nom_de_la_BDD`
-
-NB 3 : il faut donc penser à placer nos fichiers dans home/login (ex : home/cdupont) via SFTP avant de lancer cette commande.
-
-NB 4 : tous les fichiers restxq de synopsx se trouve désormais dans webapp (et plus dans webapp et repo)???
-
-
+NB 1 : il faut donc penser à placer nos fichiers dans home/login (ex : home/cdupont) via SFTP avant de lancer cette commande.
 
 ### Les commandes ssh :
 * On ouvre un terminal et on se connecte à au serveur dédié grâce à son login :
