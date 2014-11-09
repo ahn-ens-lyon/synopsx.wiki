@@ -13,6 +13,9 @@ Le service GitHub propose plusieurs ressources pour commencer. Notamment : [15 
 ### [Pages d'aide du service github](help.github.com)
 Simple et concis, approprié pour travailler avec le service en ligne GitHub 
 
+### [Un pense-bête pour Git](https://github.com/sawmac/get-acquainted-with-git)
+Court et bien foutu
+
 Mieux comprendre le fonctionnement de Git
 ----------
 
